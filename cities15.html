@@ -261,6 +261,11 @@
     }
     .ep-listen:hover { opacity: 0.82; transform: translateY(-1px); }
 
+    /* Artwork wrapper with fallback until artwork is added */
+    .ep-art-wrap { position: relative; width: 100%; aspect-ratio: 1 / 1; background: var(--beige-deep); display: flex; align-items: center; justify-content: center; }
+    .ep-art-wrap .ep-artwork { position: absolute; inset: 0; height: 100%; }
+    .ep-art-fallback { font-family: 'Caprasimo', serif; font-size: 2.5rem; color: var(--slate-dark); opacity: 0.4; }
+
     /* Coming soon card */
     .ep-card--soon {
       background: var(--beige);
@@ -449,40 +454,57 @@
         </div>
       </div>
 
-      <!-- Episodes 4–6: Coming Soon -->
-      <div class="ep-card ep-card--soon">
-        <div class="ep-artwork-soon">
-          <svg width="48" height="48" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.2">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6l4 2M12 2a10 10 0 100 20A10 10 0 0012 2z"/>
-          </svg>
+      <!-- Episode 4 -->
+      <div class="ep-card">
+        <div class="ep-art-wrap">
+          <span class="ep-art-fallback">Ep. 4</span>
+          <img class="ep-artwork" src="assets/cities15-ep4.jpg" alt="Episode 4 artwork: On thin ice" onerror="this.style.display='none'">
         </div>
         <div class="ep-body">
           <p class="ep-num">Episode 4</p>
-          <p class="ep-title">Coming soon</p>
+          <p class="ep-title">On thin ice</p>
+          <a href="https://cities1point5.buzzsprout.com/2054827/episodes/20133709-oh-canada-on-thin-ice" target="_blank" rel="noopener" class="ep-listen">
+            <svg width="12" height="12" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M8 5v14l11-7z"/>
+            </svg>
+            Listen
+          </a>
         </div>
       </div>
 
-      <div class="ep-card ep-card--soon">
-        <div class="ep-artwork-soon">
-          <svg width="48" height="48" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.2">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6l4 2M12 2a10 10 0 100 20A10 10 0 0012 2z"/>
-          </svg>
+      <!-- Episode 5 -->
+      <div class="ep-card">
+        <div class="ep-art-wrap">
+          <span class="ep-art-fallback">Ep. 5</span>
+          <img class="ep-artwork" src="assets/cities15-ep5.jpg" alt="Episode 5 artwork: Who pays for this?" onerror="this.style.display='none'">
         </div>
         <div class="ep-body">
           <p class="ep-num">Episode 5</p>
-          <p class="ep-title">Coming soon</p>
+          <p class="ep-title">Who pays for this?</p>
+          <a href="https://cities1point5.buzzsprout.com/2054827/episodes/20201793-oh-canada-who-pays-for-this" target="_blank" rel="noopener" class="ep-listen">
+            <svg width="12" height="12" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M8 5v14l11-7z"/>
+            </svg>
+            Listen
+          </a>
         </div>
       </div>
 
-      <div class="ep-card ep-card--soon">
-        <div class="ep-artwork-soon">
-          <svg width="48" height="48" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.2">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6l4 2M12 2a10 10 0 100 20A10 10 0 0012 2z"/>
-          </svg>
+      <!-- Episode 6 -->
+      <div class="ep-card">
+        <div class="ep-art-wrap">
+          <span class="ep-art-fallback">Ep. 6</span>
+          <img class="ep-artwork" src="assets/cities15-ep6.jpg" alt="Episode 6 artwork: The Canadian Climate Action City Sampler" onerror="this.style.display='none'">
         </div>
         <div class="ep-body">
           <p class="ep-num">Episode 6</p>
-          <p class="ep-title">Coming soon</p>
+          <p class="ep-title">The Canadian Climate Action City Sampler</p>
+          <a href="https://cities1point5.buzzsprout.com/2054827/episodes/20272271-oh-canada-the-canadian-climate-action-city-sampler" target="_blank" rel="noopener" class="ep-listen">
+            <svg width="12" height="12" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M8 5v14l11-7z"/>
+            </svg>
+            Listen
+          </a>
         </div>
       </div>
 
